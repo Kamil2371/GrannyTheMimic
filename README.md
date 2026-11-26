@@ -9,7 +9,6 @@ A MelonLoader mod for *Granny: The Mimic* that triggers automatic random environ
 - Random events occur automatically during a game.
 - Up to 5 events per game.
 - Random interval of approximately 70–110 seconds.
-- No manual key or F8 trigger is required.
 
 ## Installation
 
